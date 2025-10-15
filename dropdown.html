@@ -1,0 +1,53 @@
+<html>
+<head>
+<title>Drop-down-menu</title>
+<style>
+.drop-down{
+position:relative;
+display:inline-block;
+}
+.drop-down-content{
+position:absoulte;
+display:none;
+min-width:160px;
+padding:16px;
+box-shadow:5px 5px 10px 16px rgba(0,0,0,0.3);
+z-index:1;
+}
+.drop-down-content a{
+background-color:#fff;
+color:black;
+text-decoration:none;
+display:block;
+}
+.drop-down-content a:hover{
+background-color:gray;
+color:white;
+}
+
+.drop-down:hover .drop-down-content {
+  display: block;
+}
+
+.drop-down-button{
+background-color:blue;
+color:white;
+padding:16px;
+font-size:16px;
+display:block;
+}
+
+</style>
+</head>
+<body>
+<div class="drop-down">
+<button class="drop-down-button">DROPDOWN</button>
+<div class="drop-down-content">
+<a href="#">LINK1</a>
+<a href="#">LINK2</a>
+<a href="#">LINK3</a>
+<a href="#">LINK4</a>
+</div>
+</div>
+</body>
+</html>

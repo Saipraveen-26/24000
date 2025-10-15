@@ -1,0 +1,52 @@
+<html>
+<head>
+<title>Horizontal menu</title>
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: gray;
+  overflow: hidden;
+  display: flex;
+  justify-content: start; /* aligns items to the left */
+}
+
+li {
+  margin-right: 10px; /* adjust spacing between items */
+}
+
+li:last-child {
+  margin-right: 0; /* removes extra space after last item */
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 10px; /* reduce left/right padding */
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: green;
+  color: brown;
+}
+
+.fixed {
+  background-color: violet;
+  color: lightblue;
+}
+</style>
+</head>
+<body>
+
+<ul>
+  <li><a href="#" class="fixed">HOME</a></li>
+  <li><a href="#">ABOUT ME</a></li>
+  <li><a href="#">CONTACT</a></li>
+  <li><a href="#">LOGIN</a></li>
+</ul>
+
+</body>
+</html>
